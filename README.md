@@ -4,13 +4,17 @@
 
 
 ## 📚 Descrição do Projeto
+
 O objetivo do sistema é ajudar usuários a organizarem suas rotinas diárias de forma simples e intuitiva.
 
 O objetivo do sistema é permitir o cadastro, edição e exclusão de tarefas, garantindo que nada seja esquecido durante o dia.
 
 ## 🚧 Status do Projeto
+
 ( ) Em desenvolvimento
+
 (x) Finalizado
+
 ## 🔨 Funcionalidades
 
 - Cadastro de Usuários: Login seguro para salvar listas individuais.
@@ -19,12 +23,22 @@ O objetivo do sistema é permitir o cadastro, edição e exclusão de tarefas, g
  
 - Filtros Avançados: Organização por prioridade (Alta, Média, Baixa).
   
-## 💻 Tecnologias Utilizadas
-- __________________________________
-- __________________________________
-- __________________________________
+## 💻 Tecnologias Utilizadas 
+
+- Frontend: React.js, Tailwind CSS.
+
+- Backend: Node.js, Express.
+
+- Banco de Dados: MongoDB.
+
 ## 📁 Acesso ao Projeto
+
 O projeto pode ser acessado no meu repositório do GitHub.
+
+https://github.com/Giulls22
+
 ## 👨‍💻 Autor
-Nome: __________________________________
-GitHub: __________________________________
+
+Nome: Giuliane Maria.
+
+GitHub: (https://github.com/Giulls22)
